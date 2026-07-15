@@ -7,7 +7,7 @@
 **Build, deploy, and operate AI agents and workflows for your organization — with the
 governance and production depth that automation tools skip.**
 
-[Website](https://sageai.solutions) · [Docs](https://docs.sageai.solutions) · [Compass Marketplace](https://github.com/useSage/compass-marketplace)
+[Website](https://sageai.solutions) · [Docs](https://docs.sageai.solutions) · [Compass Marketplace](https://github.com/sageai-solutions/compass-marketplace)
 
 </div>
 
@@ -45,7 +45,7 @@ hosts, and keeps improving it, shipped as versioned releases.
 **Build AI on Compass — right from Claude Code.**
 
 ```
-/plugin marketplace add useSage/compass-marketplace
+/plugin marketplace add sageai-solutions/compass-marketplace
 /plugin install compass@sage
 ```
 
