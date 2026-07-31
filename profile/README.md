@@ -1,6 +1,6 @@
 <div align="center">
 
-# Sage
+# Sage AI Solutions
 
 ### The production AI platform.
 
